@@ -65,7 +65,7 @@
     "next": "16.1.6",
     "onnxruntime-web": "^1.26.0",
     "openai": "6.49.0",
-    "papaparse": "^5.5.3",
+    "papaparse": "^5.7.1",
     "partial-json": "^0.1.7",
     "pdfjs-dist": "^4.10.38",
     "pi-mcp-adapter": "2.31.0",
